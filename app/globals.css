@@ -1,0 +1,32 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Outfit', system-ui, -apple-system, sans-serif;
+  background: #F7F5F0;
+  color: #1C1917;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3 {
+  font-family: 'Fraunces', Georgia, serif;
+}
+
+::-webkit-scrollbar { width: 5px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: #ccc; border-radius: 4px; }
+
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(16px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.fade-up { animation: fadeUp 0.5s ease forwards; }
+.fade-up-d1 { animation: fadeUp 0.5s ease 0.1s forwards; opacity: 0; }
+.fade-up-d2 { animation: fadeUp 0.5s ease 0.2s forwards; opacity: 0; }
+.fade-up-d3 { animation: fadeUp 0.5s ease 0.3s forwards; opacity: 0; }
+.fade-up-d4 { animation: fadeUp 0.5s ease 0.4s forwards; opacity: 0; }
